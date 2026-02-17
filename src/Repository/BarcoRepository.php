@@ -3,6 +3,7 @@
 namespace App\Repository;
 
 use App\Model\Barco;
+use http\Env\Response;
 use Psr\Log\LoggerInterface;
 
 class BarcoRepository
@@ -11,7 +12,7 @@ class BarcoRepository
     {
         $this->logger-> info('Colección de barcos');
     }
-    public function findALl(): Array
+    public function findALl(): array
     {
         return [
             new Barco(
@@ -36,5 +37,14 @@ class BarcoRepository
                 'Destroyed',
             ),
         ];
+    }
+    public function find(int $id): ?Barco
+    {
+        foreach($this->findALl() as $barco){
+            if ($barco->getId()===$id) {
+                return $barco;
+            }
+        }
+        return null;
     }
 }
