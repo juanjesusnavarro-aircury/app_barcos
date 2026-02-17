@@ -54,4 +54,17 @@ class Barco
     {
         return $this->id;
     }
+    public function getStatusString(): string
+    {
+        return $this->status->value;
+    }
+    public function getStatusImageFilename(): string
+    {
+        return match ($this -> status) {
+          BarcoStatusEnum::CURSED=> 'images/status-cursed.png',
+          BarcoStatusEnum::DECEASED=> 'images/status-deceased.jpg',
+          BarcoStatusEnum::DESTROYED=> 'images/status-destroyed.png',
+        };
+    }
+
 }

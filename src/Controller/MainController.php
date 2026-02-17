@@ -13,7 +13,7 @@ use Symfony\Component\Routing\Attribute\Route;
 class MainController extends AbstractController
 {
     // Asocia a la raiz, la URL '/' este método
-    #[Route('/')]
+    #[Route('/', name: 'app_homepage')]
     //QUé va a hacer el controller
     public function homepage(BarcoRepository $barcoRepository): Response
     // Cuando se accede a "/", se ejecuta la acción homepage()
