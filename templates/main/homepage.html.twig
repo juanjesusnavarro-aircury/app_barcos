@@ -12,10 +12,10 @@
 
 <div>
     {# se accede a la variable numeroImaginario, que es un number, por eso puede multiplicarse#}
-    Estoy imaginando un total de {{ numeroImaginario * 10}} números
+    Estoy imaginando un total de {{ barcos|length * 10}} números
 
     {# eso es un condicional #}
-    {%  if numeroImaginario > 400 %}
+    {%  if barcos|length > 2 %}
         <p>
         Piensas muy alto
         </p>
