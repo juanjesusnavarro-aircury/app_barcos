@@ -1,0 +1,38 @@
+<h1>Esto es una prueba:</h1> Esto debería salir al lado
+
+<div>
+    {# se accede a la variable numeroImaginario, que es un number, por eso puede multiplicarse#}
+    Estoy imaginando un total de {{ numeroImaginario * 10}} números
+
+    {# eso es un condicional #}
+    {%  if numeroImaginario > 400 %}
+        <p>
+        Piensas muy alto
+        </p>
+    {% endif %}
+</div>
+
+
+{# formato de tabla y como usar propiedades de un objeto que está en el Controlador#}
+
+<div>
+    <h2>Mi Barco</h2>
+    <table>
+        <tr>
+            <th>Nombre</th>
+            <td>{{ myShip.name }}</td>
+        </tr>
+        <tr>
+            <th>Clase</th>
+            <td>{{ myShip.class }}</td>
+        </tr>
+        <tr>
+            <th>Capitán</th>
+            <td>{{ myShip.captain }}</td>
+        </tr>
+        <tr>
+            <th>Estado</th>
+            <td>{{ myShip.status }}</td>
+        </tr>
+    </table>
+</div>
