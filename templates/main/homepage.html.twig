@@ -1,3 +1,13 @@
+
+{# esto permite heredar el formato de bloques de base.html.twig#}
+{% extends 'base.html.twig'  %}
+
+{#VAmos a heredar el título pero vamos a cambiarlo  #}
+{# parent() llama al title original, pero me permite añadir cosas al hijo #}
+{% block title %} {{ parent() }} Página de prueba, welcome no aplica {% endblock %}
+
+{# señalo dónde empieza el body #}
+{%  block body %}
 <h1>Esto es una prueba:</h1> Esto debería salir al lado
 
 <div>
@@ -36,3 +46,4 @@
         </tr>
     </table>
 </div>
+{% endblock %}
