@@ -3,6 +3,7 @@
 namespace App\Repository;
 
 use App\Model\Barco;
+use App\Model\BarcoStatusEnum;
 use http\Env\Response;
 use Psr\Log\LoggerInterface;
 
@@ -20,21 +21,21 @@ class BarcoRepository
                 'Black Pearl',
                 'Vergantín',
                 'Barbossa',
-                'Cursed',
+                BarcoStatusEnum::CURSED,
             ),
             new Barco(
                 2,
                 'Kraken',
                 'Cefalópodo',
                 'Davy Jones',
-                'Deceased',
+                BarcoStatusEnum::DECEASED,
             ),
             new Barco(
                 3,
                 'Revenge Spirit',
                 'StarCruiser',
                 'Horus Lupercal',
-                'Destroyed',
+                BarcoStatusEnum::DESTROYED,
             ),
         ];
     }

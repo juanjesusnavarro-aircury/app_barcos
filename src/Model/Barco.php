@@ -10,7 +10,7 @@ class Barco
         private string $name,
         private string $class,
         private string $captain,
-        private string $status,
+        private BarcoStatusEnum $status,
     ) {
 
     }
@@ -18,7 +18,7 @@ class Barco
     /**
      * @return string
      */
-    public function getStatus(): string
+    public function getStatus(): BarcoStatusEnum
     {
         return $this->status;
     }
