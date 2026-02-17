@@ -1,0 +1,26 @@
+{%  extends 'base.html.twig' %}
+
+{% block title %} {{ barco.name }} {% endblock %}
+
+{% block body %}
+
+    <h1>Mi Barco</h1>
+
+    <table>
+        <tbody>
+        <tr>
+            <th>Name</th>
+            <td>{{ barco.name }}</td>
+        </tr>
+        <tr>
+            <th>Clase</th>
+            <td>{{ barco.class }}</td>
+        </tr>
+        <tr>
+            <th>Capitán</th>
+            <td>{{ barco.captain }}</td>
+        </tr>
+        </tbody>
+    </table>
+
+{%  endblock %}

@@ -29,7 +29,7 @@ class MainController extends AbstractController
         //Ahora carga el archivo .twig
         return $this->render('main/homepage.html.twig', [
     // Paso las variables a Twig como nuevas variables
-            'myShip' => $Barquitos,
+            'barco' => $Barquitos,
             'barcos' => $barcos,
     ]);
     }

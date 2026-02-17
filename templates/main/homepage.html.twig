@@ -30,19 +30,23 @@
     <table>
         <tr>
             <th>Nombre</th>
-            <td>{{ myShip.name }}</td>
+            <td>
+            <a href="{{ path('barco_show', {id: barco.id}) }}">
+                {{ barco.name }}
+            </a>
+            </td>
         </tr>
         <tr>
             <th>Clase</th>
-            <td>{{ myShip.class }}</td>
+            <td>{{ barco.class }}</td>
         </tr>
         <tr>
             <th>Capitán</th>
-            <td>{{ myShip.captain }}</td>
+            <td>{{ barco.captain }}</td>
         </tr>
         <tr>
             <th>Estado</th>
-            <td>{{ myShip.status }}</td>
+            <td>{{ barco.status }}</td>
         </tr>
     </table>
 </div>
